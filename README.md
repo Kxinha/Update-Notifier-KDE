@@ -44,9 +44,9 @@ curl -fsSL https://raw.githubusercontent.com/gabrielmf1998/Update-Notifier-KDE/m
 ### Or by hand, from the [releases page](https://gitlab.com/gabriel17166/update-check-fedora-rawhide/-/releases)
 
 ```bash
-sudo dnf install ./update-notifier-tray-2.0.1-1.fc46.noarch.rpm     # Fedora, RHEL
-sudo apt install ./update-notifier-tray_2.0.1-1_all.deb             # Debian, Ubuntu
-sudo pacman -U ./update-notifier-tray-2.0.1-1-any.pkg.tar.zst       # Arch, CachyOS
+sudo dnf install ./update-notifier-tray-2.0.2-1.fc46.noarch.rpm     # Fedora, RHEL
+sudo apt install ./update-notifier-tray_2.0.2-1_all.deb             # Debian, Ubuntu
+sudo pacman -U ./update-notifier-tray-2.0.2-1-any.pkg.tar.zst       # Arch, CachyOS
 chmod +x Update-Notifier-x86_64.AppImage && ./Update-Notifier-x86_64.AppImage
 ```
 
@@ -214,6 +214,7 @@ gives.
 | **Packages (n)** | The list, security first, kernel/driver next. Click one to copy its name. |
 | **Reboot now…** | Only appears when a reboot is actually pending. |
 | **Icon** | Switch shape without opening settings. |
+| **Start with system** | Puts the icon back at every login, so you never open it by hand. |
 | **Silence notifications** | The master switch, one click away. |
 | **Copy status** | The whole state as text, for a bug report or a note to yourself. |
 | **Check for Update Notifier updates** | This app's own releases. |

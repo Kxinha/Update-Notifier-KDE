@@ -13,7 +13,7 @@ from PySide6.QtWidgets import (
     QSystemTrayIcon,
 )
 
-from . import __version__, icons, pkgman, selfupdate, system
+from . import __version__, autostart, icons, pkgman, selfupdate, system
 from .config import APP_NAME, CONFIG_FILE, PROJECT_URL, PROJECT_URL_GITHUB, STATES
 
 STATE_LABELS = dict(STATES)
@@ -243,6 +243,7 @@ class UpdateTray(QObject):
             snap["state"], snap["pending"], snap["security"], snap["critical"],
             snap["reboot"], snap["busy"], snap["installing"],
             int(snap["last_check"]), snap["last_error"], snap["app_update"],
+            autostart.is_enabled(),
             tuple(p.name for p in snap["packages"][:40]),
         )
 
@@ -347,6 +348,15 @@ class UpdateTray(QObject):
             act.triggered.connect(lambda _c=False, k=key: self._set_style(k))
             group.addAction(act)
             style_menu.addAction(act)
+
+        boot = QAction("Start with system", m)
+        boot.setCheckable(True)
+        boot.setChecked(autostart.is_enabled())
+        boot.setToolTip("Write a desktop entry into ~/.config/autostart so this "
+                        "icon is there at the next login, without opening it by "
+                        "hand.")
+        boot.toggled.connect(self._set_autostart)
+        m.addAction(boot)
 
         quiet = QAction("Silence notifications", m)
         quiet.setCheckable(True)
@@ -498,6 +508,26 @@ class UpdateTray(QObject):
     def _set_quiet(self, quiet: bool) -> None:
         self.cfg["notifications_enabled"] = not quiet
         self.cfg.save()
+
+    def _set_autostart(self, enabled: bool) -> None:
+        """Toggle the login entry from the menu.
+
+        It lives in the settings window too, but the menu is where anybody
+        looks for it - 1.x had it there and the rewrite left it behind, so the
+        only way to stop opening the tray by hand every login was to know it
+        was on the Behaviour tab.
+        """
+        if not autostart.set_enabled(enabled):
+            self._warn("Autostart",
+                       "Could not write the autostart entry in "
+                       f"{autostart.AUTOSTART_DIR}.")
+            return
+        self._notify(APP_NAME, "It will start with your session."
+                     if enabled else "It will no longer start on its own.")
+        # Keep an open settings window from showing the stale value.
+        if self.settings_dialog is not None:
+            self.settings_dialog.tray_autostart.setChecked(autostart.is_enabled())
+        self._menu_fingerprint_cache = None
 
     def _set_style(self, key: str) -> None:
         self.cfg["icon_style"] = key

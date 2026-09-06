@@ -625,6 +625,11 @@ class SettingsDialog(QDialog):
 
         tray_box = QGroupBox("The tray icon")
         form = QFormLayout(tray_box)
+        self.tray_autostart = QCheckBox("Start this tray when I log in")
+        self.tray_autostart.setToolTip(
+            "Writes a desktop entry into ~/.config/autostart. The same switch "
+            "is in the tray menu.")
+        form.addRow("", self.tray_autostart)
         self.click_action = QComboBox()
         self.click_action.addItem("Open the menu", "menu")
         self.click_action.addItem("Open settings", "settings")
@@ -639,8 +644,6 @@ class SettingsDialog(QDialog):
         self.hide_when_uptodate.setToolTip(
             "It comes back the moment something is waiting.")
         form.addRow("", self.hide_when_uptodate)
-        self.tray_autostart = QCheckBox("Start this tray when I log in")
-        form.addRow("", self.tray_autostart)
         lay.addWidget(tray_box)
 
         upgrade = QGroupBox("Installing")
