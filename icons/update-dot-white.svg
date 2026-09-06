@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Forma "dot", cor white (#f2f6fa). Um arquivo por combinacao de forma e cor,
-     para que o nome do icone seja sempre estatico. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
-  <circle cx="11" cy="11" r="6.4" fill="#f2f6fa"/>
-  <circle cx="11" cy="11" r="8.6" fill="none" stroke="#f2f6fa" stroke-width="1.4" opacity="0.35"/>
-</svg>

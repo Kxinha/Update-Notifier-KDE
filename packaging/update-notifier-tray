@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launcher for the packaged install: the code lives in a private directory
+# rather than in site-packages, so a distribution upgrade of Python cannot
+# leave the tray importable-but-broken.
+exec python3 -c 'import sys; sys.path.insert(0, "/usr/share/update-notifier-tray"); from updatetray.main import main; sys.exit(main())' "$@"
