@@ -1,5 +1,5 @@
 Name:           update-notifier-tray
-Version:        2.0.0
+Version:        2.0.1
 Release:        1%{?dist}
 Summary:        Tray icon that watches for system updates
 
@@ -100,6 +100,13 @@ fi
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
 
 %changelog
+* Sat Sep 05 2026 Gabriel <110578985+gabrielmf1998@users.noreply.github.com> - 2.0.1-1
+- An animation chosen per state is now the only thing that decides whether
+  the icon moves. A second "animate when idle" switch could veto it, so
+  picking an animation for "Up to date" applied, saved and previewed
+  correctly and then did nothing in the tray, with nowhere to see why. To
+  keep a state still, give it the None animation.
+
 * Sat Sep 05 2026 Gabriel <110578985+gabrielmf1998@users.noreply.github.com> - 2.0.0-1
 - Rewritten on Qt/PySide6. The icon is now painted at runtime: 41 shapes, 33
   animations, and a colour plus an animation for each of eleven states.

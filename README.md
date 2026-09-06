@@ -44,9 +44,9 @@ curl -fsSL https://raw.githubusercontent.com/gabrielmf1998/Update-Notifier-KDE/m
 ### Or by hand, from the [releases page](https://gitlab.com/gabriel17166/update-check-fedora-rawhide/-/releases)
 
 ```bash
-sudo dnf install ./update-notifier-tray-2.0.0-1.fc46.noarch.rpm     # Fedora, RHEL
-sudo apt install ./update-notifier-tray_2.0.0-1_all.deb             # Debian, Ubuntu
-sudo pacman -U ./update-notifier-tray-2.0.0-1-any.pkg.tar.zst       # Arch, CachyOS
+sudo dnf install ./update-notifier-tray-2.0.1-1.fc46.noarch.rpm     # Fedora, RHEL
+sudo apt install ./update-notifier-tray_2.0.1-1_all.deb             # Debian, Ubuntu
+sudo pacman -U ./update-notifier-tray-2.0.1-1-any.pkg.tar.zst       # Arch, CachyOS
 chmod +x Update-Notifier-x86_64.AppImage && ./Update-Notifier-x86_64.AppImage
 ```
 
@@ -294,5 +294,5 @@ python3 assets/gen_icons.py        # regenerate the application icon PNGs and SV
 * GitLab — <https://gitlab.com/gabriel17166/update-check-fedora-rawhide>
 * GitHub — <https://github.com/gabrielmf1998/Update-Notifier-KDE>
 
-MIT licensed. Version 2.0.0 was a rewrite: 1.x was a GTK AppIndicator with 35
+MIT licensed. Version 2.0 was a rewrite: 1.x was a GTK AppIndicator with 35
 SVG files, five shapes and seven colours.

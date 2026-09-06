@@ -100,6 +100,10 @@ COLOR_PRESETS: dict[str, dict[str, str]] = {
 
 DEFAULT_COLORS = dict(COLOR_PRESETS["Classic (default)"])
 
+# An animation of "none" is how a state is kept still - there is no second,
+# global switch for it. There used to be, and it silently overrode whatever
+# was chosen here, so picking an animation for "Up to date" did nothing and
+# said nothing about why.
 DEFAULT_ANIMATIONS = {
     "unknown": "none",
     "checking": "spin",
@@ -131,7 +135,6 @@ DEFAULTS: dict = {
     "animations": DEFAULT_ANIMATIONS,
     "animation_speed": 1.0,          # 0.25 .. 3.0
     "animation_fps": 20,             # 5 .. 60
-    "animate_when_idle": False,      # keep animating in the resting states
     "icon_thickness": 1.0,           # 0.4 .. 2.5, stroke weight multiplier
     "icon_padding": 0.04,            # 0.0 .. 0.30, margin inside the icon
     "icon_scale": 1.12,              # 0.6 .. 1.6, how much of the cell to fill
