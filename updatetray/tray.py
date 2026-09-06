@@ -151,14 +151,16 @@ class UpdateTray(QObject):
 
     # ------------------------------------------------------------- animation
     def _current_animation(self) -> str:
-        state = self.monitor.state()
-        anim = self.cfg.animation_for(state)
-        if anim == "none":
-            return "none"
-        if state in ("uptodate", "unknown") and \
-                not self.cfg.get("animate_when_idle", False):
-            return "none"
-        return anim
+        """The animation for the state we are in, and nothing else.
+
+        This used to also consult an "animate when idle" switch that could
+        veto the choice made per state. Two controls for one decision meant
+        the honest one lost: picking an animation for "Up to date" applied
+        cleanly, saved, previewed correctly in the settings window - and then
+        did nothing in the tray, with nowhere to see why. A state is kept
+        still by setting its animation to None.
+        """
+        return self.cfg.animation_for(self.monitor.state())
 
     def _restart_anim_if_needed(self) -> None:
         if self._current_animation() == "none":

@@ -411,13 +411,13 @@ class SettingsDialog(QDialog):
         self.anim_fps.setRange(5, 60)
         self.anim_fps.setSuffix(" fps")
         mform.addRow("Redraw rate", self.anim_fps)
-        self.animate_idle = QCheckBox(
-            "Keep animating in the resting states (up to date, not checked)")
-        mform.addRow("", self.animate_idle)
         mform.addRow(_hint(
             "Every redraw repaints the icon at six sizes. 20 fps is smooth and "
-            "costs almost nothing; 60 is there if you want it. An animation set "
-            "to <i>None</i> stops the timer altogether."))
+            "costs almost nothing; 60 is there if you want it.<br><br>"
+            "To keep a state still, give it the <i>None</i> animation on the "
+            "States tab — that stops the timer altogether. By default the two "
+            "resting states, <i>Up to date</i> and <i>Not checked yet</i>, are "
+            "already set that way."))
         lay.addWidget(speed)
 
         lay.addStretch(1)
@@ -966,7 +966,6 @@ class SettingsDialog(QDialog):
 
         self.anim_speed.setValue(float(cfg.get("animation_speed", 1.0)))
         self.anim_fps.setValue(int(cfg.get("animation_fps", 20)))
-        self.animate_idle.setChecked(bool(cfg.get("animate_when_idle", False)))
 
         for key, _ in STATES:
             self._color_buttons[key].set_color(cfg.color_for(key))
@@ -1030,7 +1029,6 @@ class SettingsDialog(QDialog):
             "animations": anims,
             "animation_speed": self.anim_speed.value(),
             "animation_fps": self.anim_fps.value(),
-            "animate_when_idle": self.animate_idle.isChecked(),
 
             "show_badge": self.show_badge.isChecked(),
             "badge_source": self.badge_source.currentData(),
