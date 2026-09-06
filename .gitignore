@@ -1,4 +1,8 @@
 __pycache__/
 *.pyc
+dist/
 *.rpm
+*.deb
+*.pkg.tar.zst
+*.AppImage
 *.tar.gz

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Update Notifier
+GenericName=Update Checker
+Comment=Watch for system updates from the tray, and see at a glance when a security or kernel update is waiting
+Exec=/usr/bin/update-notifier-tray
+Icon=update-notifier-tray
+Terminal=false
+Categories=System;PackageManager;Settings;
+Keywords=update;upgrade;dnf;apt;pacman;zypper;rpm;deb;tray;notifier;packages;security;
+StartupNotify=false
+SingleMainWindow=true
+X-GNOME-Autostart-enabled=true
