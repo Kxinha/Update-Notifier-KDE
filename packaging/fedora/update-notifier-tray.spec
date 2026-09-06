@@ -1,5 +1,5 @@
 Name:           update-notifier-tray
-Version:        2.0.1
+Version:        2.0.2
 Release:        1%{?dist}
 Summary:        Tray icon that watches for system updates
 
@@ -100,6 +100,12 @@ fi
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
 
 %changelog
+* Sat Sep 05 2026 Gabriel <110578985+gabrielmf1998@users.noreply.github.com> - 2.0.2-1
+- "Start with system" is back in the tray menu, where 1.x had it. It was
+  still available in the settings window, but only if you knew to look on
+  the Behaviour tab for it, so the obvious way to stop opening the icon by
+  hand at every login had gone missing.
+
 * Sat Sep 05 2026 Gabriel <110578985+gabrielmf1998@users.noreply.github.com> - 2.0.1-1
 - An animation chosen per state is now the only thing that decides whether
   the icon moves. A second "animate when idle" switch could veto it, so
