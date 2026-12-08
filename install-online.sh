@@ -1,15 +1,15 @@
 #!/bin/sh
 # Update Notifier — online installer.
 #
-#   curl -fsSL https://gitlab.com/gabriel17166/update-check-fedora-rawhide/-/raw/main/install-online.sh | sh
+#   curl -fsSL https://gitlab.com/kxinha/update-check-fedora-rawhide/-/raw/main/install-online.sh | sh
 #
 # Works out which package this machine takes, pulls that asset from the latest
 # release and hands it to the local package manager. Unknown distributions get
 # the AppImage in ~/.local/bin.
 set -eu
 
-GITLAB_PROJECT="gabriel17166%2Fupdate-check-fedora-rawhide"
-GITHUB_PROJECT="gabrielmf1998/Update-Notifier-KDE"
+GITLAB_PROJECT="kxinha%2Fupdate-check-fedora-rawhide"
+GITHUB_PROJECT="Kxinha/Update-Notifier-KDE"
 GITLAB_API="https://gitlab.com/api/v4/projects/$GITLAB_PROJECT/releases?per_page=1"
 GITHUB_API="https://api.github.com/repos/$GITHUB_PROJECT/releases/latest"
 

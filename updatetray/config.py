@@ -9,8 +9,8 @@ from pathlib import Path
 
 APP_NAME = "Update Notifier"
 APP_ID = "update-notifier-tray"
-PROJECT_URL = "https://gitlab.com/gabriel17166/update-check-fedora-rawhide"
-PROJECT_URL_GITHUB = "https://github.com/gabrielmf1998/Update-Notifier-KDE"
+PROJECT_URL = "https://gitlab.com/kxinha/update-check-fedora-rawhide"
+PROJECT_URL_GITHUB = "https://github.com/Kxinha/Update-Notifier-KDE"
 
 CONFIG_DIR = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) / APP_ID
 CONFIG_FILE = CONFIG_DIR / "config.json"

@@ -34,8 +34,8 @@ from PySide6.QtCore import QObject, Signal
 from . import __version__, system
 from .config import PROJECT_URL, PROJECT_URL_GITHUB
 
-GITLAB_PROJECT = "gabriel17166/update-check-fedora-rawhide"
-GITHUB_PROJECT = "gabrielmf1998/Update-Notifier-KDE"
+GITLAB_PROJECT = "kxinha/update-check-fedora-rawhide"
+GITHUB_PROJECT = "Kxinha/Update-Notifier-KDE"
 
 GITLAB_API = (f"https://gitlab.com/api/v4/projects/"
               f"{quote(GITLAB_PROJECT, safe='')}/releases?per_page=1")
@@ -49,9 +49,9 @@ SOURCES = [
 # The one-liner that installs the right package for whatever distribution it
 # is run on. It is the same script the repository ships as install-online.sh.
 INSTALL_COMMANDS = {
-    "gitlab": ("curl -fsSL https://gitlab.com/gabriel17166/"
+    "gitlab": ("curl -fsSL https://gitlab.com/kxinha/"
                "update-check-fedora-rawhide/-/raw/main/install-online.sh | sh"),
-    "github": ("curl -fsSL https://raw.githubusercontent.com/gabrielmf1998/"
+    "github": ("curl -fsSL https://raw.githubusercontent.com/Kxinha/"
                "Update-Notifier-KDE/main/install-online.sh | sh"),
 }
 

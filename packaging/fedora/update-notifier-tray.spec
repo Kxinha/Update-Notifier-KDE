@@ -4,7 +4,7 @@ Release:        1%{?dist}
 Summary:        Tray icon that watches for system updates
 
 License:        MIT
-URL:            https://gitlab.com/gabriel17166/update-check-fedora-rawhide
+URL:            https://gitlab.com/kxinha/update-check-fedora-rawhide
 Source0:        %{name}-%{version}.tar.gz
 
 BuildArch:      noarch

@@ -32,16 +32,16 @@ One line, on any of the four families. It picks the package your distribution
 takes, pulls it from the latest release and hands it to your package manager:
 
 ```bash
-curl -fsSL https://gitlab.com/gabriel17166/update-check-fedora-rawhide/-/raw/main/install-online.sh | sh
+curl -fsSL https://gitlab.com/kxinha/update-check-fedora-rawhide/-/raw/main/install-online.sh | sh
 ```
 
 or from the GitHub mirror:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/gabrielmf1998/Update-Notifier-KDE/main/install-online.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Kxinha/Update-Notifier-KDE/main/install-online.sh | sh
 ```
 
-### Or by hand, from the [releases page](https://gitlab.com/gabriel17166/update-check-fedora-rawhide/-/releases)
+### Or by hand, from the [releases page](https://gitlab.com/kxinha/update-check-fedora-rawhide/-/releases)
 
 ```bash
 sudo dnf install ./update-notifier-tray-2.0.2-1.fc46.noarch.rpm     # Fedora, RHEL
@@ -292,8 +292,8 @@ python3 assets/gen_icons.py        # regenerate the application icon PNGs and SV
 
 ## Repositories
 
-* GitLab — <https://gitlab.com/gabriel17166/update-check-fedora-rawhide>
-* GitHub — <https://github.com/gabrielmf1998/Update-Notifier-KDE>
+* GitLab — <https://gitlab.com/kxinha/update-check-fedora-rawhide>
+* GitHub — <https://github.com/Kxinha/Update-Notifier-KDE>
 
 MIT licensed. Version 2.0 was a rewrite: 1.x was a GTK AppIndicator with 35
 SVG files, five shapes and seven colours.
