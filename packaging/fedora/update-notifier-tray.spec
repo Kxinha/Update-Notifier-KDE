@@ -1,5 +1,5 @@
 Name:           update-notifier-tray
-Version:        2.0.2
+Version:        2.0.3
 Release:        1%{?dist}
 Summary:        Tray icon that watches for system updates
 
@@ -100,6 +100,9 @@ fi
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
 
 %changelog
+* Thu Dec 10 2026 Kxinha <110578985+Kxinha@users.noreply.github.com> - 2.0.3-1
+- Point updates and links at the current GitHub and GitLab account names
+
 * Sat Sep 05 2026 Gabriel <110578985+gabrielmf1998@users.noreply.github.com> - 2.0.2-1
 - "Start with system" is back in the tray menu, where 1.x had it. It was
   still available in the settings window, but only if you knew to look on

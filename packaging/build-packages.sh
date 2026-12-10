@@ -8,7 +8,7 @@
 set -euo pipefail
 
 NAME=update-notifier-tray
-VERSION=2.0.2
+VERSION=2.0.3
 RELEASE=1
 MAINT="Gabriel Marques Ferrarezi <110578985+gabrielmf1998@users.noreply.github.com>"
 URL="https://gitlab.com/kxinha/update-check-fedora-rawhide"

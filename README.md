@@ -44,9 +44,9 @@ curl -fsSL https://raw.githubusercontent.com/Kxinha/Update-Notifier-KDE/main/ins
 ### Or by hand, from the [releases page](https://gitlab.com/kxinha/update-check-fedora-rawhide/-/releases)
 
 ```bash
-sudo dnf install ./update-notifier-tray-2.0.2-1.fc46.noarch.rpm     # Fedora, RHEL
-sudo apt install ./update-notifier-tray_2.0.2-1_all.deb             # Debian, Ubuntu
-sudo pacman -U ./update-notifier-tray-2.0.2-1-any.pkg.tar.zst       # Arch, CachyOS
+sudo dnf install ./update-notifier-tray-2.0.3-1.fc46.noarch.rpm     # Fedora, RHEL
+sudo apt install ./update-notifier-tray_2.0.3-1_all.deb             # Debian, Ubuntu
+sudo pacman -U ./update-notifier-tray-2.0.3-1-any.pkg.tar.zst       # Arch, CachyOS
 chmod +x Update-Notifier-x86_64.AppImage && ./Update-Notifier-x86_64.AppImage
 ```
 
