@@ -1,3 +1,3 @@
 """Update Notifier - a system tray front end for your package manager."""
 
-__version__ = "2.0.2"
+__version__ = "2.0.3"
