@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Asking GitLab or GitHub whether there is a newer release of this tray.
 
 This is separate from everything else in the program on purpose: the rest

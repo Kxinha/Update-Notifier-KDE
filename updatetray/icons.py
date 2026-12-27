@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Every icon is painted at runtime, so any style/colour/animation combo works.
 
 Nothing in here knows about packages: it takes a style, a colour, an animation

@@ -3,7 +3,7 @@ Version:        2.0.3
 Release:        1%{?dist}
 Summary:        Tray icon that watches for system updates
 
-License:        MIT
+License:        GPL-3.0-or-later
 URL:            https://gitlab.com/kxinha/update-check-fedora-rawhide
 Source0:        %{name}-%{version}.tar.gz
 

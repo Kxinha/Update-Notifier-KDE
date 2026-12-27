@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """The tray icon itself: menu, tooltip, animation loop and notifications."""
 
 from __future__ import annotations

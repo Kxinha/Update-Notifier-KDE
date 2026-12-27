@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """The package manager on this machine, and the loop that watches it.
 
 Checking is always read-only and always runs as the user: "dnf check-update",

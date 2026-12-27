@@ -1,4 +1,7 @@
 #!/bin/sh
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
 # Update Notifier — online installer.
 #
 #   curl -fsSL https://gitlab.com/kxinha/update-check-fedora-rawhide/-/raw/main/install-online.sh | sh

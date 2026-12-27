@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
 # Builds every package into dist/:  .rpm (Fedora), .deb (Debian/Ubuntu),
 # .pkg.tar.zst (Arch) and an .AppImage.
 #
@@ -116,7 +119,7 @@ builddate = $(date +%s)
 packager = $MAINT
 size = $SIZE
 arch = any
-license = MIT
+license = GPL-3.0-or-later
 depend = python
 depend = pyside6
 depend = polkit

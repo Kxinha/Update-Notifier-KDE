@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Kxinha. This credit must be kept, see the end of LICENSE.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
 """Talking to the rest of the system: subprocesses, terminals, systemd, curl.
 
 Everything the tray does on its own is read-only and runs as the user. The

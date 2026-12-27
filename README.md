@@ -295,5 +295,11 @@ python3 assets/gen_icons.py        # regenerate the application icon PNGs and SV
 * GitLab — <https://gitlab.com/kxinha/update-check-fedora-rawhide>
 * GitHub — <https://github.com/Kxinha/Update-Notifier-KDE>
 
-MIT licensed. Version 2.0 was a rewrite: 1.x was a GTK AppIndicator with 35
+Version 2.0 was a rewrite: 1.x was a GTK AppIndicator with 35
 SVG files, five shapes and seven colours.
+
+## License
+
+[GPL-3.0-or-later](LICENSE). Copyright (C) 2026 Kxinha.
+
+You can use, change and share this project. If you share it, changed or not, the source code has to stay open under the same license, and the credit to Kxinha with the link to this repository has to stay. That credit is an additional term under section 7(b) of the GPL, written at the end of [LICENSE](LICENSE).
